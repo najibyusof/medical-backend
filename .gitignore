@@ -1,0 +1,40 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+/auth.json
+*.pem
+
+# Logs
+*.log
+
+# Dependencies and build output
+/node_modules
+/vendor
+/public/build
+/public/hot
+/public/storage
+
+# Local data and runtime files
+/database/*.sqlite*
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+/storage/*.key
+/storage/pail
+
+# Tests and tooling
+.phpunit.result.cache
+/.phpunit.cache
+/.phpactor.json
+
+# OS and editors
+.DS_Store
+Thumbs.db
+Homestead.json
+Homestead.yaml
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+*.swp
